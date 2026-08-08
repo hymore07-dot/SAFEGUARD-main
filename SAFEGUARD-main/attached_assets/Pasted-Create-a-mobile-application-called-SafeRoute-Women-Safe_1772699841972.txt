@@ -1,0 +1,137 @@
+Create a mobile application called “SafeRoute – Women Safety App.”
+
+The app should help women travel safely by tracking routes, detecting deviations, and sending emergency alerts.
+
+Core Features
+1. User Registration
+
+Simple signup/login using phone number or email.
+
+Allow user to add:
+
+Name
+
+Emergency contacts (minimum 3)
+
+Home address
+
+Trusted places
+
+2. Route Fixing System
+
+User enters:
+
+Starting location
+
+Destination
+
+Use map navigation to generate a fixed safe route.
+
+The system should monitor the user's movement via GPS.
+
+If the user deviates from the planned route by more than 100 meters, trigger a warning notification.
+
+3. Live Location Tracking
+
+Real-time GPS tracking.
+
+Share live location with selected emergency contacts.
+
+Contacts receive a tracking link.
+
+4. SOS Emergency System
+
+Include a large SOS button on the home screen.
+
+When pressed:
+
+Send emergency SMS to contacts.
+
+Share live location.
+
+Automatically call the first emergency contact.
+
+Send alert message:
+
+Example message:
+“I may be in danger. My live location: [GPS LINK]. Please help immediately.”
+
+5. Shake Detection
+
+If the phone is shaken 3 times quickly, trigger SOS automatically.
+
+6. Safe Zone Alerts
+
+Allow user to mark locations as:
+
+Safe
+
+Unsafe
+
+If the user enters an unsafe zone, show warning notification.
+
+7. Audio + Video Evidence
+
+When SOS activates:
+
+Automatically start audio recording
+
+Option to start front camera recording
+
+Store recordings locally and optionally upload to cloud.
+
+8. Route Deviation Detection
+
+Continuously compare user GPS with planned route.
+
+If deviation occurs:
+
+Ask: “Are you safe?”
+
+If user doesn't respond in 30 seconds, automatically send SOS alert.
+
+Interface Requirements
+
+Design a modern, simple UI with:
+
+Home Screen:
+
+Map view
+
+Start Journey button
+
+SOS button (large red)
+
+Share Location button
+
+Bottom Navigation:
+
+Home
+
+Start Route
+
+Emergency Contacts
+
+Safety Map
+
+Settings
+
+Technical Requirements
+
+Platform: Android
+
+Use Google Maps API for route navigation.
+
+Use GPS location tracking.
+
+Use SMS API for alerts.
+
+Use background service for route monitoring.
+
+Additional Smart Features (Optional but preferred)
+
+AI-based safe route suggestion using crime data.
+
+Night travel warning.
+
+Nearby police station / hospital locator.
